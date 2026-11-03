@@ -1,0 +1,230 @@
+  1. Chandra Enterprises
+  2. Lucas TVS
+  3. Accurub Tech
+  4. AJ Fibertek
+  5. Akriti Sign Systems
+  6. Automotive Axles
+  7. AVI Industries
+  8. Avadhoot Industries
+  9. Bajaj Auto
+ 10. Bhavani Industries
+ 11. Bhushan Engineers
+ 12. CJ DARCL Logistics
+ 13. Comer Industries
+ 14. Decostyle Technics
+ 15. Deltron Indus
+ 16. Ferrum Extreme Engineering
+ 17. Forvia Faurecia
+ 18. G Plast Industries
+ 19. Genie Auto Products
+ 20. Goyal Paper Udyog
+ 21. Gurunanak Engineers
+ 22. Interpump Hydraulics India
+ 23. Jayshree Polymers
+ 24. Jayashree Tubestech Components
+ 25. Jupiter Industrial Works
+ 26. JMT Auto
+ 27. Knorr-Bremse
+ 28. Kumar Tools & Stampings
+ 29. Lear Automotive India
+ 30. Marelli SKH Exhaust Systems
+ 31. Masstrans Technologies
+ 32. Matric Auto Solutions
+ 33. Metal Profiles
+ 34. Maxis Motion Control
+ 35. Mayur Industries
+ 36. Milind Enterprises
+ 37. MM Forgings India
+ 38. Nash Industries
+ 39. Nelson
+ 40. NBC Bearings (NEI)
+ 41. Nirmiti Precision
+ 42. OBSC Perfection Limited
+ 43. Perfect Dynamics Auto
+ 44. Presswell Tools & Components
+ 45. Rajshree Industries
+ 46. Ramkrishna Forgings
+ 47. Roop Polymers
+ 48. Roulunds Braking India
+ 49. RSB Transmissions
+ 50. Safe N Fast Carrier
+ 51. Sadhu Forging
+ 52. Sharda Motors
+ 53. Shivayogi Enterprises
+ 54. Siddhalaxmi Engg
+ 55. SKH
+ 56. Siddharth Forgings
+ 57. Sintercom India
+ 58. Speed King Express
+ 59. Tata Motors
+ 60. Tata Toyo Radiator
+ 61. Tenneco Clean AIR India Limited
+ 62. Tirupati Tool Tech & Automation
+ 63. Turbo Energy
+ 64. Unifrax India Limited
+ 65. Vardhman Custom Clearing & Forwarding Agency
+ 66. Vi-Son Cables
+ 67. Vishwakrama Enterprises
+ 68. Blue Energy Commercial Vehicles
+ 69. DAO EVTECH
+ 70. Teconnex India
+ 71. Steel Strips Wheels
+ 72. Zenith Forge
+ 73. Star Engineers India
+ 74. Sailesh Cargo
+ 75. Renuka Logistics
+ 76. VL Industries
+ 77. Precision Pressing Manufacturing
+ 78. Genau Extrusion
+ 79. BOX N Freight Logistics Solution
+ 80. Shri Swamiji Train Carriers
+ 81. HI Components
+ 82. Maa Bhawani Components
+ 83. National Rubber Udyog
+ 84. Euler Motors
+ 85. Ascend Fluid Systems
+ 86. Tata Hitachi Construction Machinery
+ 87. YMIK Solutions
+ 88. Indian Rubber
+ 89. Vinos India Metals
+ 90. Daechang India Seat Company
+ 91. KM Seal
+ 92. Aditi Translogistics
+ 93. Endurance Technologies
+ 94. Poonam Enterprises
+ 95. Airseal Technology LLP
+ 96. Reflexallen India
+ 97. Sundram Fasteners
+ 98. Polyrub Extrusions
+ 99. Pradip Plastic Moulders
+100. Sansera Engineering
+101. Safex Fire Services
+102. Sedemac Mechatronics
+103. Castleton Spring
+104. SDC Complete Solution
+105. Sumit Enterprises
+106. Swaraj Engineering
+107. J K Fenner India Limited
+108. Saddles International Automotive
+109. Ecocat India
+110. Pooja Engineers
+111. TACO (Tata Autocomp)
+112. Machenzzo INC
+113. SS Auto & Forge
+114. Pinnacle Engineers
+115. TM Automotive Seating Systems
+116. Oswin Industries
+117. Arka Aluminium
+118. Lomax Auto Technologies Limited
+119. Accolade Electronics
+120. Sudarshan Auto Engineering
+121. ANC Industries
+122. Polyplastics Industries India
+123. Ashtech Tooling & Stampings
+124. Aditya Enterprises
+125. Tata Autocomp Systems
+126. HARIOM AIR Express
+127. Tata Passenger Electric Mobility
+128. Fourfront
+129. Shree Meher Auto Parts Industries
+130. Integral Fasteners
+131. ZF India
+132. Super Enterprises
+133. S. Bachubhai & Sons
+134. Tata Autocomp Hendrickson
+135. UNO Minda EV Systems
+136. Thakur Plastics
+137. Presstech Engineering
+138. Narayan Engineering CO
+139. RAV Industries
+140. Supreme Industries
+141. PSR Toolings & Stampings
+142. Unique Auto Assemblies Ichalkaranji
+143. Tata Cummins
+144. Anandji Haridas & CO Private
+145. Shine Automation
+146. Servokon Systems Limited
+147. Emkay Casting Forging LLP
+148. Vyoma Graphics
+149. Instant Supply Chain Solutions
+150. SOM Autotech
+151. Star Fasteners
+152. Pune Polymers
+153. Metaforge Engineering India
+154. Starways Industries
+155. Pune Metagraph
+156. Pricol
+157. Talbros Automotive
+158. Niky Precision Engineers
+159. Shree Jagannath Engineering
+160. Sunshine Products
+161. Hanuman Transport
+162. Dham Fasteners
+163. Accurate Industries
+164. Purflux Engine Systems India
+165. Netmech Engineering PVT Limited
+166. Shroff Textiles Limited
+167. Varroc Engineering
+168. SRI Unnat Metaliks
+169. Precialp Precision India
+170. Tata Advanced Systems
+171. Welnit Industries
+172. MD Industries
+173. SAI Industries
+174. Messer Cutting Systems India
+175. Polymek Products
+176. Cascy Forge India
+177. Plasma Paints
+178. Global Pacific Industries
+179. G.B Rubber Products
+180. Geist Pressifab
+181. Fair Products India
+182. ASPEE Springs Limited
+183. Kohinoor Ropes
+184. Himalayan Autoera India
+185. Endure-Air Systems
+186. Apex Auto
+187. Walia Auto Ancillaries
+188. Aadesh Engineering
+189. Tries Automotion
+190. Deepak Enterprises
+191. Rose Engineered Products India
+192. Leoni Wiring Systems Pune
+193. Victory Precisions
+194. Zillion Springs
+195. NEW Tech India Products
+196. HEW Precision Works
+197. Noor Engineering Works
+198. Trinity Engineers
+199. Alfa Flexitubes
+200. Auto Wires
+201. Shri SAI Stampings
+202. Joyson Anand Abhishek Safety Systems
+203. Empire Auto
+204. Delkart Industries Limited
+205. GT Auto Industries
+206. Autofast
+207. Motherson Sumi Wiring
+208. TAFE
+209. HCH Bearing India
+210. Streamline Trans Logistics
+211. Sunrise Plastic Industries
+212. KSP Auto & Forge
+213. Amit Engineers
+214. Bosch
+215. Global Packaging
+216. Yantraksh Logistics
+217. Rizler India
+218. Ganesh Auto Parts
+219. Rashi Cargo Service
+220. Repool India
+221. A ONE Carriers & Logistics
+222. Suji Industrial Plastics
+223. Aditya Auto Products
+224. LAN India
+225. Multimarg Carriers
+226. Imperial Auto Industries
+227. Amkeis Engineering
+228. Makino Auto Industries
+229. AMJ Corporation
+230. Durovalves India

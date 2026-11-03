@@ -1,0 +1,1382 @@
+[
+  {
+    "name": "Chandra Enterprises",
+    "logo": "images/clients/chandra-enterprises.png",
+    "sector": "Auto components & engineering",
+    "domain": "chandraenterprises.in"
+  },
+  {
+    "name": "Lucas TVS",
+    "logo": "images/clients/lucas-tvs-ltd.jpg",
+    "sector": "Auto components & engineering",
+    "domain": "lucastvs.com"
+  },
+  {
+    "name": "Accurub Tech",
+    "logo": "images/clients/accurub-tech.png",
+    "sector": "Auto components & engineering",
+    "domain": "accurub.com"
+  },
+  {
+    "name": "AJ Fibertek",
+    "logo": "images/clients/aj-fibertek.svg",
+    "sector": "Auto components & engineering",
+    "domain": "ajfibertek.com"
+  },
+  {
+    "name": "Akriti Sign Systems",
+    "logo": "images/clients/akriti-sign-systems-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "akritisign.com"
+  },
+  {
+    "name": "Automotive Axles",
+    "logo": "images/clients/automotive-axles.png",
+    "sector": "Auto components & engineering",
+    "domain": "autoaxle.com"
+  },
+  {
+    "name": "AVI Industries",
+    "logo": "images/clients/avi-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "aviindustries.in"
+  },
+  {
+    "name": "Avadhoot Industries",
+    "logo": "images/clients/avadhoot-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "avadhoot.com"
+  },
+  {
+    "name": "Bajaj Auto",
+    "logo": "images/clients/bajaj-auto-ltd.jpg",
+    "sector": "OEMs & vehicle makers",
+    "domain": "bajajauto.com"
+  },
+  {
+    "name": "Bhavani Industries",
+    "logo": "images/clients/bhavani-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "bhavaniindustries.in"
+  },
+  {
+    "name": "Bhushan Engineers",
+    "logo": "images/clients/bhushan-engineers.svg",
+    "sector": "Auto components & engineering",
+    "domain": "bhushanengineers.com"
+  },
+  {
+    "name": "CJ DARCL Logistics",
+    "logo": "images/clients/cj-darcl-logistics-limited.png",
+    "sector": "Logistics partners",
+    "domain": "darcl.com"
+  },
+  {
+    "name": "Comer Industries",
+    "logo": "images/clients/comer-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "comerindustriesspa.com"
+  },
+  {
+    "name": "Decostyle Technics",
+    "logo": "images/clients/decostyle-technics-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Deltron Indus",
+    "logo": "images/clients/deltron-indus.png",
+    "sector": "Auto components & engineering",
+    "domain": "deltron.in"
+  },
+  {
+    "name": "Ferrum Extreme Engineering",
+    "logo": "images/clients/ferrum-extreme-engineering-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": "ferrumextreme.com"
+  },
+  {
+    "name": "Forvia Faurecia",
+    "logo": "images/clients/forvia-faurecia-sfc-solutions.png",
+    "sector": "Auto components & engineering",
+    "domain": "forvia.com"
+  },
+  {
+    "name": "G Plast Industries",
+    "logo": "images/clients/g-plast-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "gplast.in"
+  },
+  {
+    "name": "Genie Auto Products",
+    "logo": "images/clients/genie-auto-products-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "genieautoproducts.com"
+  },
+  {
+    "name": "Goyal Paper Udyog",
+    "logo": "images/clients/goyal-paper-udyog.svg",
+    "sector": "Auto components & engineering",
+    "domain": "goyalpaper.com"
+  },
+  {
+    "name": "Gurunanak Engineers",
+    "logo": "images/clients/gurunanak-engineers.svg",
+    "sector": "Auto components & engineering",
+    "domain": "gurunanakengineers.com"
+  },
+  {
+    "name": "Interpump Hydraulics India",
+    "logo": "images/clients/interpump-hydraulics-india-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Jayshree Polymers",
+    "logo": "images/clients/jayshree-polymers.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "jayshreepolymers.com"
+  },
+  {
+    "name": "Jayashree Tubestech Components",
+    "logo": "images/clients/jayashree-tubestech-components.svg",
+    "sector": "Auto components & engineering",
+    "domain": "jayashreetube.com"
+  },
+  {
+    "name": "Jupiter Industrial Works",
+    "logo": "images/clients/jupiter-industrial-works.svg",
+    "sector": "Auto components & engineering",
+    "domain": "jupiterindustrial.com"
+  },
+  {
+    "name": "JMT Auto",
+    "logo": "images/clients/jmt-auto-ltd.jpg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Knorr-Bremse",
+    "logo": "images/clients/knorr-bremse-india.png",
+    "sector": "Auto components & engineering",
+    "domain": "knorr-bremse.com"
+  },
+  {
+    "name": "Kumar Tools & Stampings",
+    "logo": "images/clients/kumar-tools-stampings.svg",
+    "sector": "Auto components & engineering",
+    "domain": "kumartools.com"
+  },
+  {
+    "name": "Lear Automotive India",
+    "logo": "images/clients/lear-automotive-india-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "lear.com"
+  },
+  {
+    "name": "Marelli SKH Exhaust Systems",
+    "logo": "images/clients/marelli-skh-exhaust-systems-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "marelli.com"
+  },
+  {
+    "name": "Masstrans Technologies",
+    "logo": "images/clients/masstrans-technologies-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "masstrans.in"
+  },
+  {
+    "name": "Matric Auto Solutions",
+    "logo": "images/clients/matric-auto-solutions-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "matricauto.com"
+  },
+  {
+    "name": "Metal Profiles",
+    "logo": "images/clients/metal-profiles.ico",
+    "sector": "Forging, metals & precision",
+    "domain": "metalprofiles.in"
+  },
+  {
+    "name": "Maxis Motion Control",
+    "logo": "images/clients/maxis-motion-control-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Mayur Industries",
+    "logo": "images/clients/mayur-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "mayurindustries.in"
+  },
+  {
+    "name": "Milind Enterprises",
+    "logo": "images/clients/milind-enterprises.svg",
+    "sector": "Auto components & engineering",
+    "domain": "milindenterprises.com"
+  },
+  {
+    "name": "MM Forgings India",
+    "logo": "images/clients/mm-forgings-india-ltd.svg",
+    "sector": "Forging, metals & precision",
+    "domain": null
+  },
+  {
+    "name": "Nash Industries",
+    "logo": "images/clients/nash-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "nashindustries.in"
+  },
+  {
+    "name": "Nelson",
+    "logo": "images/clients/nelson.svg",
+    "sector": "Auto components & engineering",
+    "domain": "nelson.in"
+  },
+  {
+    "name": "NBC Bearings (NEI)",
+    "logo": "images/clients/national-engineering-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "nbcbearings.com"
+  },
+  {
+    "name": "Nirmiti Precision",
+    "logo": "images/clients/nirmiti-precision-pvt-ltd.ico",
+    "sector": "Auto components & engineering",
+    "domain": "nirmitiprecision.com"
+  },
+  {
+    "name": "OBSC Perfection Limited",
+    "logo": "images/clients/obsc-perfection-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "obscperfection.com"
+  },
+  {
+    "name": "Perfect Dynamics Auto",
+    "logo": "images/clients/perfect-dynamics-auto-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "perfectdynamics.in"
+  },
+  {
+    "name": "Presswell Tools & Components",
+    "logo": "images/clients/presswell-tools-components.svg",
+    "sector": "Auto components & engineering",
+    "domain": "presswelltools.com"
+  },
+  {
+    "name": "Rajshree Industries",
+    "logo": "images/clients/rajshree-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "rajshreeindustries.com"
+  },
+  {
+    "name": "Ramkrishna Forgings",
+    "logo": "images/clients/ramakrishna-forgings-ltd.png",
+    "sector": "Forging, metals & precision",
+    "domain": "ramkrishnaforgings.com"
+  },
+  {
+    "name": "Roop Polymers",
+    "logo": "images/clients/roop-polymers-ltd.png",
+    "sector": "Polymers, rubber & materials",
+    "domain": "rooppolymers.com"
+  },
+  {
+    "name": "Roulunds Braking India",
+    "logo": "images/clients/roulunds-braking-india-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "roulunds.com"
+  },
+  {
+    "name": "RSB Transmissions",
+    "logo": "images/clients/rsb-transmissions.png",
+    "sector": "Auto components & engineering",
+    "domain": "rsbglobal.com"
+  },
+  {
+    "name": "Safe N Fast Carrier",
+    "logo": "images/clients/safe-n-fast-carrier-pvt-ltd.png",
+    "sector": "Logistics partners",
+    "domain": "safenfast.com"
+  },
+  {
+    "name": "Sadhu Forging",
+    "logo": "images/clients/sadhu-forging-ltd.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "sadhuforging.com"
+  },
+  {
+    "name": "Sharda Motors",
+    "logo": "images/clients/sharda-motors.png",
+    "sector": "Auto components & engineering",
+    "domain": "shardamotor.com"
+  },
+  {
+    "name": "Shivayogi Enterprises",
+    "logo": "images/clients/shivayogi-enterprises.svg",
+    "sector": "Auto components & engineering",
+    "domain": "shivayogi.com"
+  },
+  {
+    "name": "Siddhalaxmi Engg",
+    "logo": "images/clients/siddhalaxmi-engg-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "siddhalaxmi.com"
+  },
+  {
+    "name": "SKH",
+    "logo": "images/clients/skh.ico",
+    "sector": "Auto components & engineering",
+    "domain": "skhgroup.com"
+  },
+  {
+    "name": "Siddharth Forgings",
+    "logo": "images/clients/siddharth-forgings.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "siddharthforgings.com"
+  },
+  {
+    "name": "Sintercom India",
+    "logo": "images/clients/sintercom-india-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "sintercom.co.in"
+  },
+  {
+    "name": "Speed King Express",
+    "logo": "images/clients/speed-king-express.svg",
+    "sector": "Auto components & engineering",
+    "domain": "speedkingexpress.com"
+  },
+  {
+    "name": "Tata Motors",
+    "logo": "images/clients/tata-motors-ltd.png",
+    "sector": "OEMs & vehicle makers",
+    "domain": "tatamotors.com"
+  },
+  {
+    "name": "Tata Toyo Radiator",
+    "logo": "images/clients/tata-toyo-radiator-ltd.jpg",
+    "sector": "Auto components & engineering",
+    "domain": "tatatoyo.com"
+  },
+  {
+    "name": "Tenneco Clean AIR India Limited",
+    "logo": "images/clients/tenneco-clean-air-india-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "tenneco.com"
+  },
+  {
+    "name": "Tirupati Tool Tech & Automation",
+    "logo": "images/clients/tirupati-tool-tech-automation.svg",
+    "sector": "Auto components & engineering",
+    "domain": "tirupatitooltech.com"
+  },
+  {
+    "name": "Turbo Energy",
+    "logo": "images/clients/turbo-energy.svg",
+    "sector": "Auto components & engineering",
+    "domain": "turboenergy.co.in"
+  },
+  {
+    "name": "Unifrax India Limited",
+    "logo": "images/clients/unifrax-india-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "unifrax.com"
+  },
+  {
+    "name": "Vardhman Custom Clearing & Forwarding Agency",
+    "logo": "images/clients/vardhman-custom-clearing-forwarding-agency.svg",
+    "sector": "Auto components & engineering",
+    "domain": "vardhmancustom.com"
+  },
+  {
+    "name": "Vi-Son Cables",
+    "logo": "images/clients/vi-son-cables-pvt-ltd.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "visoncables.com"
+  },
+  {
+    "name": "Vishwakrama Enterprises",
+    "logo": "images/clients/vishwakrama-enterprises.svg",
+    "sector": "Auto components & engineering",
+    "domain": "vishwakrama.com"
+  },
+  {
+    "name": "Blue Energy Commercial Vehicles",
+    "logo": "images/clients/blue-energy-commercial-vehicles.svg",
+    "sector": "OEMs & vehicle makers",
+    "domain": "blueenergy.co.in"
+  },
+  {
+    "name": "DAO EVTECH",
+    "logo": "images/clients/dao-evtech.svg",
+    "sector": "OEMs & vehicle makers",
+    "domain": "daoevtech.com"
+  },
+  {
+    "name": "Teconnex India",
+    "logo": "images/clients/teconnex-india-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "teconnex.com"
+  },
+  {
+    "name": "Steel Strips Wheels",
+    "logo": "images/clients/steel-strip-wheel-limited.png",
+    "sector": "Forging, metals & precision",
+    "domain": "sswlindia.com"
+  },
+  {
+    "name": "Zenith Forge",
+    "logo": "images/clients/zenith-forge.png",
+    "sector": "Forging, metals & precision",
+    "domain": "zenithforge.com"
+  },
+  {
+    "name": "Star Engineers India",
+    "logo": "images/clients/star-engineers-india-private-limited.ico",
+    "sector": "Auto components & engineering",
+    "domain": "starengineers.in"
+  },
+  {
+    "name": "Sailesh Cargo",
+    "logo": "images/clients/sailesh-cargo.svg",
+    "sector": "Logistics partners",
+    "domain": "saileshcargo.com"
+  },
+  {
+    "name": "Renuka Logistics",
+    "logo": "images/clients/renuka-logistics.png",
+    "sector": "Logistics partners",
+    "domain": "renukalogistics.com"
+  },
+  {
+    "name": "VL Industries",
+    "logo": "images/clients/vl-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "vlindustries.in"
+  },
+  {
+    "name": "Precision Pressing Manufacturing",
+    "logo": "images/clients/precision-pressing-manufacturing.png",
+    "sector": "Auto components & engineering",
+    "domain": "precisionpressing.com"
+  },
+  {
+    "name": "Genau Extrusion",
+    "logo": "images/clients/genau-extrusion-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "genau.in"
+  },
+  {
+    "name": "BOX N Freight Logistics Solution",
+    "logo": "images/clients/box-n-freight-logistics-solution-pvt-ltd.png",
+    "sector": "Logistics partners",
+    "domain": "boxnfreight.com"
+  },
+  {
+    "name": "Shri Swamiji Train Carriers",
+    "logo": "images/clients/shri-swamiji-train-carriers-pvt-ltd.svg",
+    "sector": "Logistics partners",
+    "domain": "shriswamiji.com"
+  },
+  {
+    "name": "HI Components",
+    "logo": "images/clients/hi-components.svg",
+    "sector": "Auto components & engineering",
+    "domain": "hicomponents.in"
+  },
+  {
+    "name": "Maa Bhawani Components",
+    "logo": "images/clients/maa-bhawani-components-and-fabrication-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": "maabhawani.com"
+  },
+  {
+    "name": "National Rubber Udyog",
+    "logo": "images/clients/national-rubber-udyog.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "nationalrubber.com"
+  },
+  {
+    "name": "Euler Motors",
+    "logo": "images/clients/euler-motors-pvt-ltd.jpg",
+    "sector": "OEMs & vehicle makers",
+    "domain": "eulermotors.com"
+  },
+  {
+    "name": "Ascend Fluid Systems",
+    "logo": "images/clients/ascend-fluid-systems.svg",
+    "sector": "Auto components & engineering",
+    "domain": "ascendfluid.com"
+  },
+  {
+    "name": "Tata Hitachi Construction Machinery",
+    "logo": "images/clients/tata-hitachi-construction-machinery.png",
+    "sector": "OEMs & vehicle makers",
+    "domain": "tatahitachi.co.in"
+  },
+  {
+    "name": "YMIK Solutions",
+    "logo": "images/clients/ymik-solutions.svg",
+    "sector": "Auto components & engineering",
+    "domain": "ymiksolutions.com"
+  },
+  {
+    "name": "Indian Rubber",
+    "logo": "images/clients/indian-rubber.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "indianrubber.in"
+  },
+  {
+    "name": "Vinos India Metals",
+    "logo": "images/clients/vinos-india-metals-private-limited.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "vinosindia.com"
+  },
+  {
+    "name": "Daechang India Seat Company",
+    "logo": "images/clients/daechang-india-seat-company-pvt-ltd.ico",
+    "sector": "Auto components & engineering",
+    "domain": "daechang.com"
+  },
+  {
+    "name": "KM Seal",
+    "logo": "images/clients/km-seal.svg",
+    "sector": "Auto components & engineering",
+    "domain": "kmseal.com"
+  },
+  {
+    "name": "Aditi Translogistics",
+    "logo": "images/clients/aditi-translogistics.svg",
+    "sector": "Logistics partners",
+    "domain": "adititranslogistics.com"
+  },
+  {
+    "name": "Endurance Technologies",
+    "logo": "images/clients/endurance-technologies-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "endurancegroup.com"
+  },
+  {
+    "name": "Poonam Enterprises",
+    "logo": "images/clients/poonam-enterprises.png",
+    "sector": "Auto components & engineering",
+    "domain": "poonamenterprises.com"
+  },
+  {
+    "name": "Airseal Technology LLP",
+    "logo": "images/clients/airseal-technology-llp.svg",
+    "sector": "Auto components & engineering",
+    "domain": "airseal.in"
+  },
+  {
+    "name": "Reflexallen India",
+    "logo": "images/clients/reflexallen-india-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "reflexallen.com"
+  },
+  {
+    "name": "Sundram Fasteners",
+    "logo": "images/clients/sundram-fasteners-ltd.png",
+    "sector": "Polymers, rubber & materials",
+    "domain": "sundram.com"
+  },
+  {
+    "name": "Polyrub Extrusions",
+    "logo": "images/clients/poly-rub-extrusions-india-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "polyrub.com"
+  },
+  {
+    "name": "Pradip Plastic Moulders",
+    "logo": "images/clients/pradip-plastic-moulders-pvt-ltd.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": null
+  },
+  {
+    "name": "Sansera Engineering",
+    "logo": "images/clients/sansera-engineering-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "sansera.in"
+  },
+  {
+    "name": "Safex Fire Services",
+    "logo": "images/clients/safex-fire-services-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Sedemac Mechatronics",
+    "logo": "images/clients/sedemac-mechatronics-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Castleton Spring",
+    "logo": "images/clients/castleton-spring-private-limited.png",
+    "sector": "Forging, metals & precision",
+    "domain": "castletonspring.com"
+  },
+  {
+    "name": "SDC Complete Solution",
+    "logo": "images/clients/sdc-complete-solution.svg",
+    "sector": "Auto components & engineering",
+    "domain": "sdcsolutions.in"
+  },
+  {
+    "name": "Sumit Enterprises",
+    "logo": "images/clients/sumit-enterprises.svg",
+    "sector": "Auto components & engineering",
+    "domain": "sumitenterprises.in"
+  },
+  {
+    "name": "Swaraj Engineering",
+    "logo": "images/clients/swaraj-engineering.svg",
+    "sector": "Auto components & engineering",
+    "domain": "swarajengineering.com"
+  },
+  {
+    "name": "J K Fenner India Limited",
+    "logo": "images/clients/j-k-fenner-india-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "jkfenner.com"
+  },
+  {
+    "name": "Saddles International Automotive",
+    "logo": "images/clients/saddles-international-automotive.svg",
+    "sector": "Auto components & engineering",
+    "domain": "saddles.in"
+  },
+  {
+    "name": "Ecocat India",
+    "logo": "images/clients/ecocat-india-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "ecocat.com"
+  },
+  {
+    "name": "Pooja Engineers",
+    "logo": "images/clients/pooja-engineers.png",
+    "sector": "Auto components & engineering",
+    "domain": "poojaengineers.com"
+  },
+  {
+    "name": "TACO (Tata Autocomp)",
+    "logo": "images/clients/taco-tata-autocomp.png",
+    "sector": "Auto components & engineering",
+    "domain": "tataautocomp.com"
+  },
+  {
+    "name": "Machenzzo INC",
+    "logo": "images/clients/machenzzo-inc.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "SS Auto & Forge",
+    "logo": "images/clients/ss-auto-and-forge.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "ssautoforge.com"
+  },
+  {
+    "name": "Pinnacle Engineers",
+    "logo": "images/clients/pinnacle-engineers.svg",
+    "sector": "Auto components & engineering",
+    "domain": "pinnacleengineers.in"
+  },
+  {
+    "name": "TM Automotive Seating Systems",
+    "logo": "images/clients/tm-automotive-seating-systems.ico",
+    "sector": "Auto components & engineering",
+    "domain": "tmautomotive.com"
+  },
+  {
+    "name": "Oswin Industries",
+    "logo": "images/clients/oswin-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "oswinindustries.com"
+  },
+  {
+    "name": "Arka Aluminium",
+    "logo": "images/clients/arka-aluminium-pvt-ltd.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "arkaaluminium.com"
+  },
+  {
+    "name": "Lomax Auto Technologies Limited",
+    "logo": "images/clients/lomax-auto-technologies-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "lomaxauto.com"
+  },
+  {
+    "name": "Accolade Electronics",
+    "logo": "images/clients/accolade-electronics-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "accoladeelectronics.com"
+  },
+  {
+    "name": "Sudarshan Auto Engineering",
+    "logo": "images/clients/sudarshan-auto-engineering.svg",
+    "sector": "Auto components & engineering",
+    "domain": "sudarshanauto.com"
+  },
+  {
+    "name": "ANC Industries",
+    "logo": "images/clients/anc-industries-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": "ancindustries.com"
+  },
+  {
+    "name": "Polyplastics Industries India",
+    "logo": "images/clients/polyplastics-industries-india-private-limited.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "polyplastics.com"
+  },
+  {
+    "name": "Ashtech Tooling & Stampings",
+    "logo": "images/clients/ashtech-tooling-stampings-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": "ashtechtooling.com"
+  },
+  {
+    "name": "Aditya Enterprises",
+    "logo": "images/clients/aditya-enterprises.svg",
+    "sector": "Auto components & engineering",
+    "domain": "adityaenterprises.in"
+  },
+  {
+    "name": "Tata Autocomp Systems",
+    "logo": "images/clients/tata-autocomp-systems-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "tataautocomp.com"
+  },
+  {
+    "name": "HARIOM AIR Express",
+    "logo": "images/clients/hariom-air-express.svg",
+    "sector": "Logistics partners",
+    "domain": "hariomairexpress.com"
+  },
+  {
+    "name": "Tata Passenger Electric Mobility",
+    "logo": "images/clients/tata-passenger-electric-mobility-ltd.png",
+    "sector": "OEMs & vehicle makers",
+    "domain": "tatamotors.com"
+  },
+  {
+    "name": "Fourfront",
+    "logo": "images/clients/fourfront-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "fourfront.in"
+  },
+  {
+    "name": "Shree Meher Auto Parts Industries",
+    "logo": "images/clients/shree-meher-auto-parts-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "shreemeher.com"
+  },
+  {
+    "name": "Integral Fasteners",
+    "logo": "images/clients/integral-fasteners.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "integralfasteners.com"
+  },
+  {
+    "name": "ZF India",
+    "logo": "images/clients/zf-india-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "zf.com"
+  },
+  {
+    "name": "Super Enterprises",
+    "logo": "images/clients/super-enterprises.svg",
+    "sector": "Auto components & engineering",
+    "domain": "superenterprises.in"
+  },
+  {
+    "name": "S. Bachubhai & Sons",
+    "logo": "images/clients/s-bachubhai-and-sons.svg",
+    "sector": "Auto components & engineering",
+    "domain": "sbachubhai.com"
+  },
+  {
+    "name": "Tata Autocomp Hendrickson",
+    "logo": "images/clients/tata-autocomp-hendrickson-suspensions.png",
+    "sector": "Auto components & engineering",
+    "domain": "tataautocomp.com"
+  },
+  {
+    "name": "UNO Minda EV Systems",
+    "logo": "images/clients/uno-minda-ev-systems-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "unominda.com"
+  },
+  {
+    "name": "Thakur Plastics",
+    "logo": "images/clients/thakur-plastics.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "thakurplastics.com"
+  },
+  {
+    "name": "Presstech Engineering",
+    "logo": "images/clients/presstech-engineering-and-tooling.png",
+    "sector": "Auto components & engineering",
+    "domain": "presstech.in"
+  },
+  {
+    "name": "Narayan Engineering CO",
+    "logo": "images/clients/narayan-engineering-co.svg",
+    "sector": "Auto components & engineering",
+    "domain": "narayanengg.com"
+  },
+  {
+    "name": "RAV Industries",
+    "logo": "images/clients/rav-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "ravindustries.com"
+  },
+  {
+    "name": "Supreme Industries",
+    "logo": "images/clients/the-supreme-industries-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "supreme.co.in"
+  },
+  {
+    "name": "PSR Toolings & Stampings",
+    "logo": "images/clients/psr-toolings-and-stampings-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "psrtoolings.com"
+  },
+  {
+    "name": "Unique Auto Assemblies Ichalkaranji",
+    "logo": "images/clients/unique-auto-assemblies-ichalkaranji.svg",
+    "sector": "Auto components & engineering",
+    "domain": "uniqueautoassemblies.com"
+  },
+  {
+    "name": "Tata Cummins",
+    "logo": "images/clients/tata-cummins-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "tatacummins.com"
+  },
+  {
+    "name": "Anandji Haridas & CO Private",
+    "logo": "images/clients/anandji-haridas-co-private-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Shine Automation",
+    "logo": "images/clients/shine-automation.svg",
+    "sector": "Auto components & engineering",
+    "domain": "shineautomation.in"
+  },
+  {
+    "name": "Servokon Systems Limited",
+    "logo": "images/clients/servokon-systems-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "servokon.com"
+  },
+  {
+    "name": "Emkay Casting Forging LLP",
+    "logo": "images/clients/emkay-casting-forging-llp.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "emkayforging.com"
+  },
+  {
+    "name": "Vyoma Graphics",
+    "logo": "images/clients/vyoma-graphics.svg",
+    "sector": "Auto components & engineering",
+    "domain": "vyomagraphics.com"
+  },
+  {
+    "name": "Instant Supply Chain Solutions",
+    "logo": "images/clients/instant-supply-chain-solutions-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": "instantsupplychain.com"
+  },
+  {
+    "name": "SOM Autotech",
+    "logo": "images/clients/som-autotech-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Star Fasteners",
+    "logo": "images/clients/star-fasteners-private-limited.png",
+    "sector": "Polymers, rubber & materials",
+    "domain": "starfasteners.in"
+  },
+  {
+    "name": "Pune Polymers",
+    "logo": "images/clients/pune-polymers-pvt-ltd.png",
+    "sector": "Polymers, rubber & materials",
+    "domain": "punepolymers.com"
+  },
+  {
+    "name": "Metaforge Engineering India",
+    "logo": "images/clients/metaforge-engineering-india-private-limited.svg",
+    "sector": "Forging, metals & precision",
+    "domain": null
+  },
+  {
+    "name": "Starways Industries",
+    "logo": "images/clients/starways-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "starways.in"
+  },
+  {
+    "name": "Pune Metagraph",
+    "logo": "images/clients/pune-metagraph.svg",
+    "sector": "Auto components & engineering",
+    "domain": "punemetagraph.com"
+  },
+  {
+    "name": "Pricol",
+    "logo": "images/clients/pricol-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "pricol.com"
+  },
+  {
+    "name": "Talbros Automotive",
+    "logo": "images/clients/talbros-automotive-components-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "talbros.com"
+  },
+  {
+    "name": "Niky Precision Engineers",
+    "logo": "images/clients/niky-precision-engineers-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "nikyprecision.com"
+  },
+  {
+    "name": "Shree Jagannath Engineering",
+    "logo": "images/clients/shree-jagannath-engineering.png",
+    "sector": "Auto components & engineering",
+    "domain": "shreejagannath.com"
+  },
+  {
+    "name": "Sunshine Products",
+    "logo": "images/clients/sunshine-products.png",
+    "sector": "Auto components & engineering",
+    "domain": "sunshineproducts.in"
+  },
+  {
+    "name": "Hanuman Transport",
+    "logo": "images/clients/hanuman-transport.ico",
+    "sector": "Logistics partners",
+    "domain": "hanumantransport.com"
+  },
+  {
+    "name": "Dham Fasteners",
+    "logo": "images/clients/dham-fasteners.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "dhamfasteners.com"
+  },
+  {
+    "name": "Accurate Industries",
+    "logo": "images/clients/accurate-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "accurateindustries.in"
+  },
+  {
+    "name": "Purflux Engine Systems India",
+    "logo": "images/clients/purflux-engine-systems-india-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "purflux.com"
+  },
+  {
+    "name": "Netmech Engineering PVT Limited",
+    "logo": "images/clients/netmech-engineering-pvt-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "netmech.com"
+  },
+  {
+    "name": "Shroff Textiles Limited",
+    "logo": "images/clients/shroff-textiles-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "shrofftextiles.com"
+  },
+  {
+    "name": "Varroc Engineering",
+    "logo": "images/clients/varroc-engineering-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "varroc.com"
+  },
+  {
+    "name": "SRI Unnat Metaliks",
+    "logo": "images/clients/sri-unnat-metaliks-private-limited.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "sriunnat.com"
+  },
+  {
+    "name": "Precialp Precision India",
+    "logo": "images/clients/precialp-precision-india-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "precialp.com"
+  },
+  {
+    "name": "Tata Advanced Systems",
+    "logo": "images/clients/tata-advanced-systems-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "tataadvancedsystems.com"
+  },
+  {
+    "name": "Welnit Industries",
+    "logo": "images/clients/welnit-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "welnit.com"
+  },
+  {
+    "name": "MD Industries",
+    "logo": "images/clients/md-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "mdindustries.in"
+  },
+  {
+    "name": "SAI Industries",
+    "logo": "images/clients/sai-industries.png",
+    "sector": "Auto components & engineering",
+    "domain": "saiindustries.in"
+  },
+  {
+    "name": "Messer Cutting Systems India",
+    "logo": "images/clients/messer-cutting-systems-india-private-limited.ico",
+    "sector": "Auto components & engineering",
+    "domain": "messer-cutting.com"
+  },
+  {
+    "name": "Polymek Products",
+    "logo": "images/clients/polymek-products.ico",
+    "sector": "Auto components & engineering",
+    "domain": "polymek.com"
+  },
+  {
+    "name": "Cascy Forge India",
+    "logo": "images/clients/cascy-forge-india-private-limited.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "cascyforge.com"
+  },
+  {
+    "name": "Plasma Paints",
+    "logo": "images/clients/plasma-paints.png",
+    "sector": "Polymers, rubber & materials",
+    "domain": "plasmapaints.com"
+  },
+  {
+    "name": "Global Pacific Industries",
+    "logo": "images/clients/global-pacific-industries-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "globalpacific.in"
+  },
+  {
+    "name": "G.B Rubber Products",
+    "logo": "images/clients/g-b-rubber-products.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "gbrubber.com"
+  },
+  {
+    "name": "Geist Pressifab",
+    "logo": "images/clients/geist-pressifab-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "geist.in"
+  },
+  {
+    "name": "Fair Products India",
+    "logo": "images/clients/fair-products-india.png",
+    "sector": "Auto components & engineering",
+    "domain": "fairproducts.in"
+  },
+  {
+    "name": "ASPEE Springs Limited",
+    "logo": "images/clients/aspee-springs-limited.png",
+    "sector": "Polymers, rubber & materials",
+    "domain": "aspee.com"
+  },
+  {
+    "name": "Kohinoor Ropes",
+    "logo": "images/clients/kohinoor-ropes-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "kohinoorropes.com"
+  },
+  {
+    "name": "Himalayan Autoera India",
+    "logo": "images/clients/himalayan-autoera-india-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": null
+  },
+  {
+    "name": "Endure-Air Systems",
+    "logo": "images/clients/endure-air-systems-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "endureair.com"
+  },
+  {
+    "name": "Apex Auto",
+    "logo": "images/clients/apex-auto-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "apexauto.in"
+  },
+  {
+    "name": "Walia Auto Ancillaries",
+    "logo": "images/clients/walia-auto-ancillaries-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "waliaauto.com"
+  },
+  {
+    "name": "Aadesh Engineering",
+    "logo": "images/clients/aadesh-engineering.svg",
+    "sector": "Auto components & engineering",
+    "domain": "aadeshengineering.com"
+  },
+  {
+    "name": "Tries Automotion",
+    "logo": "images/clients/tries-automotion.svg",
+    "sector": "Auto components & engineering",
+    "domain": "triesautomotion.com"
+  },
+  {
+    "name": "Deepak Enterprises",
+    "logo": "images/clients/deepak-enterprises.svg",
+    "sector": "Auto components & engineering",
+    "domain": "deepakenterprises.in"
+  },
+  {
+    "name": "Rose Engineered Products India",
+    "logo": "images/clients/rose-engineered-products-india-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "roseengineered.com"
+  },
+  {
+    "name": "Leoni Wiring Systems Pune",
+    "logo": "images/clients/leoni-wiring-systems-pune-private-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "leoni.com"
+  },
+  {
+    "name": "Victory Precisions",
+    "logo": "images/clients/victory-precisions-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "victoryprecisions.com"
+  },
+  {
+    "name": "Zillion Springs",
+    "logo": "images/clients/zillion-springs-private-limited.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "zillionsprings.com"
+  },
+  {
+    "name": "NEW Tech India Products",
+    "logo": "images/clients/new-tech-india-products.svg",
+    "sector": "Auto components & engineering",
+    "domain": "newtechindia.com"
+  },
+  {
+    "name": "HEW Precision Works",
+    "logo": "images/clients/hew-precision-works-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "hewprecision.com"
+  },
+  {
+    "name": "Noor Engineering Works",
+    "logo": "images/clients/noor-engineering-works.ico",
+    "sector": "Auto components & engineering",
+    "domain": "noorengineering.com"
+  },
+  {
+    "name": "Trinity Engineers",
+    "logo": "images/clients/trinity-engineers-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "trinityengineers.com"
+  },
+  {
+    "name": "Alfa Flexitubes",
+    "logo": "images/clients/alfa-flexitubes-pvt-ltd.png",
+    "sector": "Auto components & engineering",
+    "domain": "alfaflex.com"
+  },
+  {
+    "name": "Auto Wires",
+    "logo": "images/clients/auto-wires-pvt-ltd.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": null
+  },
+  {
+    "name": "Shri SAI Stampings",
+    "logo": "images/clients/shri-sai-stampings.png",
+    "sector": "Auto components & engineering",
+    "domain": "shrisai.com"
+  },
+  {
+    "name": "Joyson Anand Abhishek Safety Systems",
+    "logo": "images/clients/joyson-anand-abhishek-safety-systems.png",
+    "sector": "Auto components & engineering",
+    "domain": "anandsgroup.com"
+  },
+  {
+    "name": "Empire Auto",
+    "logo": "images/clients/empire-auto-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "empireauto.in"
+  },
+  {
+    "name": "Delkart Industries Limited",
+    "logo": "images/clients/delkart-industries-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "delkart.com"
+  },
+  {
+    "name": "GT Auto Industries",
+    "logo": "images/clients/gt-auto-industries.svg",
+    "sector": "Auto components & engineering",
+    "domain": "gtauto.in"
+  },
+  {
+    "name": "Autofast",
+    "logo": "images/clients/autofast.svg",
+    "sector": "Auto components & engineering",
+    "domain": "autofast.in"
+  },
+  {
+    "name": "Motherson Sumi Wiring",
+    "logo": "images/clients/motherson-sumi-wiring-india-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "motherson.com"
+  },
+  {
+    "name": "TAFE",
+    "logo": "images/clients/tafe-motors-and-tractors-limited.png",
+    "sector": "OEMs & vehicle makers",
+    "domain": "tafe.com"
+  },
+  {
+    "name": "HCH Bearing India",
+    "logo": "images/clients/hch-bearing-india-private-limited.svg",
+    "sector": "Forging, metals & precision",
+    "domain": "hchbearing.com"
+  },
+  {
+    "name": "Streamline Trans Logistics",
+    "logo": "images/clients/streamline-trans-logistics.svg",
+    "sector": "Logistics partners",
+    "domain": "streamlinetrans.com"
+  },
+  {
+    "name": "Sunrise Plastic Industries",
+    "logo": "images/clients/sunrise-plastic-industries.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "sunriseplastic.in"
+  },
+  {
+    "name": "KSP Auto & Forge",
+    "logo": "images/clients/ksp-auto-and-forge-private-limited.png",
+    "sector": "Forging, metals & precision",
+    "domain": "kspauto.com"
+  },
+  {
+    "name": "Amit Engineers",
+    "logo": "images/clients/amit-engineers.svg",
+    "sector": "Auto components & engineering",
+    "domain": "amitengineers.in"
+  },
+  {
+    "name": "Bosch",
+    "logo": "images/clients/bosch-limited.png",
+    "sector": "Auto components & engineering",
+    "domain": "bosch.in"
+  },
+  {
+    "name": "Global Packaging",
+    "logo": "images/clients/global-packaging.svg",
+    "sector": "Auto components & engineering",
+    "domain": "globalpackaging.in"
+  },
+  {
+    "name": "Yantraksh Logistics",
+    "logo": "images/clients/yantraksh-logistics-private-limited.png",
+    "sector": "Logistics partners",
+    "domain": "yantraksh.com"
+  },
+  {
+    "name": "Rizler India",
+    "logo": "images/clients/rizler-india-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "rizler.in"
+  },
+  {
+    "name": "Ganesh Auto Parts",
+    "logo": "images/clients/ganesh-auto-parts-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "ganeshautoparts.com"
+  },
+  {
+    "name": "Rashi Cargo Service",
+    "logo": "images/clients/rashi-cargo-service.svg",
+    "sector": "Logistics partners",
+    "domain": "rashicargo.com"
+  },
+  {
+    "name": "Repool India",
+    "logo": "images/clients/repool-india.svg",
+    "sector": "Auto components & engineering",
+    "domain": "repool.in"
+  },
+  {
+    "name": "A ONE Carriers & Logistics",
+    "logo": "images/clients/a-one-carriers-logistics.svg",
+    "sector": "Logistics partners",
+    "domain": "aonecarriers.com"
+  },
+  {
+    "name": "Suji Industrial Plastics",
+    "logo": "images/clients/suji-industrial-plastics.svg",
+    "sector": "Polymers, rubber & materials",
+    "domain": "sujiplastics.com"
+  },
+  {
+    "name": "Aditya Auto Products",
+    "logo": "images/clients/aditya-auto-products.png",
+    "sector": "Auto components & engineering",
+    "domain": "adityaauto.com"
+  },
+  {
+    "name": "LAN India",
+    "logo": "images/clients/lan-india.svg",
+    "sector": "Auto components & engineering",
+    "domain": "lanindia.in"
+  },
+  {
+    "name": "Multimarg Carriers",
+    "logo": "images/clients/multimarg-carriers-private-limited.svg",
+    "sector": "Logistics partners",
+    "domain": "multimarg.com"
+  },
+  {
+    "name": "Imperial Auto Industries",
+    "logo": "images/clients/imperial-auto-industries-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "imperialauto.in"
+  },
+  {
+    "name": "Amkeis Engineering",
+    "logo": "images/clients/amkeis-engineering-private-limited.ico",
+    "sector": "Auto components & engineering",
+    "domain": "amkeis.com"
+  },
+  {
+    "name": "Makino Auto Industries",
+    "logo": "images/clients/makino-auto-industries-private-limited.svg",
+    "sector": "Auto components & engineering",
+    "domain": "makino.co.in"
+  },
+  {
+    "name": "AMJ Corporation",
+    "logo": "images/clients/amj-corporation.svg",
+    "sector": "Auto components & engineering",
+    "domain": "amjcorp.in"
+  },
+  {
+    "name": "Durovalves India",
+    "logo": "images/clients/durovalves-india-pvt-ltd.svg",
+    "sector": "Auto components & engineering",
+    "domain": "durovalves.com"
+  }
+]

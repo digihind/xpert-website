@@ -1,0 +1,23 @@
+{
+  "name": "Xpert Logistics",
+  "short_name": "Xpert",
+  "description": "Multimodal B2B logistics across India — We Run With Quality.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#9B1B2E",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/images/brand/xpert-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
