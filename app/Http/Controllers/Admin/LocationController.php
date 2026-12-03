@@ -24,7 +24,7 @@ class LocationController extends Controller
     public function store(Request $request): RedirectResponse
     {
         $data = $this->validated($request);
-        $data['code'] = $data['code'] ?: Str::upper(Str::substr(Str::slug($data['city']), 0, 6)).'-'.Str::upper(Str::random(3));
+        $data['code'] = ($data['code'] ?? '') ?: Str::upper(Str::substr(Str::slug($data['city']), 0, 6)).'-'.Str::upper(Str::random(3));
         $data['is_active'] = $request->boolean('is_active', true);
 
         Hub::query()->create($data);
